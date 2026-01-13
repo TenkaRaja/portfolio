@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tenka Rajamouli | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#ffffff;
+  --text:#1f2937;
+  --primary:#4f46e5;
+  --secondary:#6366f1;
+  --card:#f3f4f6;
+}
+
+body.dark{
+  --bg:#0f172a;
+  --text:#f1f5f9;
+  --card:#1e293b;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:0.3s;
+}
+
+header{
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+  z-index:100;
+}
+
+nav a{
+  margin:0 12px;
+  font-weight:500;
+}
+
+.toggle{
+  background:var(--primary);
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+section{
+  padding:80px 40px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.hero{
+  text-align:center;
+  padding-top:120px;
+}
+
+.hero h1{
+  font-size:3rem;
+  color:var(--primary);
+}
+
+.hero h3{
+  margin-top:8px;
+}
+
+.hero p{
+  margin:15px 0;
+  font-size:1.2rem;
+}
+
+.buttons a{
+  display:inline-block;
+  margin:10px;
+  padding:12px 24px;
+  background:var(--primary);
+  color:white;
+  border-radius:8px;
+  transition:0.3s;
+}
+
+.buttons a:hover{
+  background:var(--secondary);
+}
+
+h2{
+  color:var(--primary);
+  margin-bottom:20px;
+  font-size:2rem;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+form{
+  max-width:500px;
+  display:grid;
+  gap:12px;
+}
+
+input,textarea{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+button{
+  background:var(--primary);
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+footer{
+  background:var(--card);
+  text-align:center;
+  padding:20px;
+}
+
+@media(max-width:768px){
+  header{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h3>Rajamouli</h3>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="toggle" onclick="toggleTheme()">Dark Mode</button>
+</header>
+
+<section class="hero">
+  <h1>Tenka Rajamouli</h1>
+  <h3>Software Developer | Full Stack Developer | Android Developer</h3>
+  <p>Building innovative, scalable, and real-world software solutions.</p>
+  <div class="buttons">
+    <a href="#projects">View Projects</a>
+    <a href="#contact">Contact Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Final-year B.Tech student in Computer Science and Engineering at KL University
+    with strong problem-solving abilities and hands-on experience in full-stack and
+    Android development. Proficient in C++, JavaScript, and Kotlin with experience in
+    Spring Boot, Node.js, Express.js, and React.js.
+  </p>
+  <p>
+    AWS Certified Cloud Practitioner with practical exposure to cloud services,
+    deployment, and building scalable applications. Passionate about developing
+    real-world software solutions.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Programming</h4>
+      <p>C++, HTML, CSS, JavaScript, Kotlin</p>
+    </div>
+    <div class="card">
+      <h4>Frameworks</h4>
+      <p>React.js, Express.js, Spring Boot</p>
+    </div>
+    <div class="card">
+      <h4>Tools & Tech</h4>
+      <p>Git, Firebase, AWS</p>
+    </div>
+    <div class="card">
+      <h4>Databases</h4>
+      <p>MySQL, MongoDB</p>
+    </div>
+    <div class="card">
+      <h4>Concepts</h4>
+      <p>OOP, DSA, REST APIs, MVVM, JWT, Cloud Computing</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>Habit Tracker Application</h4>
+      <p>
+        Android app to help users track daily habits and build positive routines with
+        real-time analytics and secure authentication.
+      </p>
+      <p><b>Tech:</b> Kotlin, XML, MVVM, MySQL, Node.js, Express.js</p>
+    </div>
+
+    <div class="card">
+      <h4>Student Extra Curricular Activities Management</h4>
+      <p>
+        Web platform to manage student events, track participation and points,
+        and provide admin controls for event management.
+      </p>
+      <p><b>Tech:</b> HTML, CSS, React.js, Spring Boot, MySQL, Railway</p>
+    </div>
+
+    <div class="card">
+      <h4>Online Bookstore</h4>
+      <p>
+        MERN-based online bookstore with JWT authentication, payment gateway
+        integration, and optimized backend APIs.
+      </p>
+      <p><b>Tech:</b> MongoDB, Express.js, React.js, Node.js</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>B.Tech in Computer Science (2022–Present)</h4>
+      <p>KL University</p>
+      <p>CGPA: 8.75</p>
+    </div>
+    <div class="card">
+      <h4>Intermediate (2020–2022)</h4>
+      <p>Sri Chaitanya Junior College</p>
+      <p>Percentage: 75%</p>
+    </div>
+    <div class="card">
+      <h4>SSC (2020)</h4>
+      <p>St. Claret EM High School</p>
+      <p>Percentage: 99%</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: 2200031151cseh1@gmail.com</p>
+  <p>Phone: 8919166204</p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/tenkarajamouli/" target="_blank">linkedin.com/in/tenkarajamouli</a></p>
+  <p>GitHub: <a href="https://github.com/TenkaRaja" target="_blank">github.com/TenkaRaja</a></p>
+
+  <form onsubmit="return sendMessage()">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="4" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Tenka Rajamouli | AWS Certified Cloud Practitioner
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("dark");
+}
+
+function sendMessage(){
+  alert("Message sent successfully! (Demo)");
+  return false;
+}
+</script>
+
+</body>
+</html>
